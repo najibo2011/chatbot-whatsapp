@@ -87,7 +87,7 @@
         if (!r.ok) throw new Error(r.status); cars = await r.json();
       } catch (e) { cars = await fetch(`/data/cars-${P.country}.json`).then((r) => r.json()); if (cfg.scope.city) cars = cars.filter((c) => c.city_slug === cfg.scope.city); }
       const [co, st] = await Promise.all([sb('countries?select=*').then((r) => r.json()).catch(() => null), null]);
-      core = window.Core.create({ countries: Array.isArray(co) ? co : base.countries, cities: base.cities, cars, settings: base.settings });
+      core = window.Core.create({ countries: Array.isArray(co) ? co : base.countries, cities: base.cities, cars, settings: base.settings, photos: base.photos });
     })());
     const sorters = { reco: (a, b) => (b.featured - a.featured) || a.price_day - b.price_day, asc: (a, b) => a.price_day - b.price_day, desc: (a, b) => b.price_day - a.price_day, month: (a, b) => a.price_month - b.price_month };
     async function draw() {
@@ -124,7 +124,7 @@
       const km = days >= 28 ? Math.round(c.kmm / 30 * days) : c.kmd * days;
       $('#summary').innerHTML = row(L.b_days, L.b_days_v.replace('{n}', days)) + row(L.b_rate, rate) + row(L.b_km, `${fmtNum(km)} km`) + row(L.b_dep, c.dep ? show(c.dep, c.cur) : L.b_none) + row(L.b_total, show(total, c.cur), 'tot');
       const B = L.wa_book, name = $('#b-name').value.trim(), phone = $('#b-phone').value.trim();
-      const lines = [B[0], '', `${B[1]} : ${c.name} (${c.color}) — ${c.ref}`, `${B[2]} : ${c.city} — ${$('#b-place').value}`, `${B[3]} : ${from} → ${to} (${L.b_days_v.replace('{n}', days)})`, `${B[4]} : ${c.cur} ${fmtNum(total)} (${rate})`];
+      const lines = [B[0], '', `${B[1]} : ${c.name}${c.color ? ` (${c.color})` : ''} — ${c.ref}`, `${B[2]} : ${c.city} — ${$('#b-place').value}`, `${B[3]} : ${from} → ${to} (${L.b_days_v.replace('{n}', days)})`, `${B[4]} : ${c.cur} ${fmtNum(total)} (${rate})`];
       if (name) lines.push(`${B[5]} : ${name}`); if (phone) lines.push(`${B[6]} : ${phone}`);
       lines.push('', B[7]);
       setWa(wa, lines.join('\n'), { name: name || null, phone: phone || null, date_from: from || null, date_to: to || null, days, est_total: total, currency: c.cur });

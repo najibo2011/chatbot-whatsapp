@@ -5,7 +5,7 @@
   const CATS = ['economy', 'suv', 'luxury', 'sports', 'convertible', 'electric', 'van'];
   const CAT_BG = { economy: '#E6EFEA', suv: '#ECE5D8', luxury: '#1B2436', sports: '#FFE0D6', convertible: '#DFE9F5', electric: '#DDF2E6', van: '#ECE4F3' };
   const CURRENCIES = ['USD', 'EUR', 'GBP', 'AED', 'SAR', 'OMR', 'MAD'];
-  const PAGES = ['how-it-works', 'partners', 'faq', 'contact', 'about', 'legal', 'terms', 'privacy', 'cookies'];
+  const PAGES = ['how-it-works', 'partners', 'faq', 'contact', 'about', 'legal', 'terms', 'privacy', 'cookies', 'credits'];
   const REGION = { ae: 'AE', sa: 'SA', om: 'OM', ma: 'MA' };
 
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -27,6 +27,9 @@
     const S = D.settings || {};
     const company = S.company || {};
     const defCountry = (S.site && S.site.defaultCountry) || 'ae';
+    const photos = D.photos || {};
+    const photoOf = (c) => (c.photo_url ? { file: c.photo_url } : photos[slugify(`${c.make} ${c.model}`)] || null);
+    const media = (c, eager) => { const ph = photoOf(c); return ph ? `<img src="${esc(ph.file)}" alt="${esc(`${c.make} ${c.model}`)}"${ph.w ? ` width="${ph.w}" height="${ph.h}"` : ''}${eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>` : carSVG(c); };
 
     const t = (lang, key, v) => fill(T[lang][key], v);
     const nm = (o, lang) => (o.name && (o.name[lang] || o.name.en)) || '';
@@ -78,8 +81,8 @@
       const msg = t(lang, 'wa_car', { name: carName(c), ref: c.ref, city: nm(ci, lang), price: money(lang, c.price_day, c.currency) });
       const u = url(lang, { type: 'car', car: c.id });
       const pc = (k, a) => `<div class="${period === k ? 'main' : ''}"><b>${price(lang, a, c.currency)}</b><small>${L['per_' + k]}</small></div>`;
-      return `<article class="card"><a class="card-media" href="${u}" style="background:${CAT_BG[c.category]}">${tag}${carSVG(c)}</a><div class="card-body">
-<div class="card-title"><h3><a href="${u}">${esc(carName(c))}</a></h3><small>${L.cat[c.category]} · ${L.color[c.color] || ''} · ${esc(nm(ci, lang))}</small></div>
+      return `<article class="card"><a class="card-media" href="${u}" style="background:${CAT_BG[c.category]}">${tag}${media(c)}</a><div class="card-body">
+<div class="card-title"><h3><a href="${u}">${esc(carName(c))}</a></h3><small>${L.cat[c.category]}${photoOf(c) ? '' : ' · ' + (L.color[c.color] || '')} · ${esc(nm(ci, lang))}</small></div>
 <div class="specs"><span>${t(lang, 'seats', { n: c.seats })}</span><span>${L.gear[c.transmission]}</span><span>${t(lang, 'bags', { n: c.bags })}</span><span>${L.fuel[c.fuel]}</span></div>
 <div class="prices">${pc('day', c.price_day)}${pc('week', c.price_week)}${pc('month', c.price_month)}</div>
 <div class="perks">${(c.perks || []).slice(0, 3).map((p) => `<span>${L.perk[p] || ''}</span>`).join('')}<span>${t(lang, 'km_day', { n: c.km_day })}</span></div>
@@ -172,13 +175,13 @@ ${o.after || ''}<section class="wrap">${ctaBand(lang, o.country)}</section>`;
     function viewCar(lang, c) {
       const L = T[lang], ci = cityBy[c.city_slug], co = countryBy[c.country], cur = c.currency;
       const similar = inCity(c.city_slug).filter((x) => x.category === c.category && x.id !== c.id).slice(0, 4);
-      const specs = [[L.sp_make, c.make], [L.sp_model, c.model], [L.sp_cat, L.cat[c.category]], [L.sp_engine, c.engine], [L.sp_hp, t(lang, 'sp_hp_v', { n: c.hp })], [L.sp_fuel, L.fuel[c.fuel]], [L.sp_gear, L.gear[c.transmission]], [L.sp_seats, c.seats], [L.sp_doors, c.doors], [L.sp_bags, c.bags], [L.sp_color, L.color[c.color]], [L.sp_pickup, c.pickup]];
+      const specs = [[L.sp_make, c.make], [L.sp_model, c.model], [L.sp_cat, L.cat[c.category]], [L.sp_engine, c.engine], [L.sp_hp, t(lang, 'sp_hp_v', { n: c.hp })], [L.sp_fuel, L.fuel[c.fuel]], [L.sp_gear, L.gear[c.transmission]], [L.sp_seats, c.seats], [L.sp_doors, c.doors], [L.sp_bags, c.bags], [L.sp_color, L.color[c.color]], [L.sp_pickup, c.pickup]].filter(([k]) => !(k === L.sp_color && photoOf(c)));
       const age = ['luxury', 'sports'].includes(c.category) ? 25 : 21;
-      const data = { id: c.id, ref: c.ref, name: carName(c), color: L.color[c.color], city: nm(ci, lang), city_slug: c.city_slug, country: c.country, cur, day: +c.price_day, week: +c.price_week, month: +c.price_month, kmd: c.km_day, kmm: c.km_month, dep: +c.deposit };
+      const data = { id: c.id, ref: c.ref, name: carName(c), color: photoOf(c) ? '' : L.color[c.color], city: nm(ci, lang), city_slug: c.city_slug, country: c.country, cur, day: +c.price_day, week: +c.price_week, month: +c.price_month, kmd: c.km_day, kmm: c.km_month, dep: +c.deposit };
       return `<section class="wrap page-head">${crumbs(lang, [[L.home, url(lang, { type: 'home' })], [nm(co, lang), url(lang, { type: 'country', country: co.code })], [nm(ci, lang), url(lang, { type: 'city', country: co.code, city: ci.slug })], [L.cat[c.category], url(lang, { type: 'citycat', country: co.code, city: ci.slug, cat: c.category })], [carName(c)]])}
-<h1>${esc(carName(c))}</h1><p class="lead-p">${L.cat[c.category]} · ${L.color[c.color]} · ${esc(nm(ci, lang))} · ${L.ref} ${c.ref}</p><div class="perks">${(c.perks || []).map((p) => `<span>${L.perk[p] || ''}</span>`).join('')}</div></section>
+<h1>${esc(carName(c))}</h1><p class="lead-p">${L.cat[c.category]} · ${esc(nm(ci, lang))} · ${L.ref} ${c.ref}</p><div class="perks">${(c.perks || []).map((p) => `<span>${L.perk[p] || ''}</span>`).join('')}</div></section>
 <section class="wrap detail" id="car" data-car="${esc(JSON.stringify(data))}"><div>
-<div class="gallery" style="background:${CAT_BG[c.category]}">${carSVG(c)}</div>
+<div class="gallery${photoOf(c) ? ' has-photo' : ''}" style="background:${CAT_BG[c.category]}">${media(c, true)}</div>${photoOf(c) && photoOf(c).author ? `<p class="muted small credit">${L.photo_note} <a href="${url(lang, { type: 'page', page: 'credits' })}">${L.p_credits}</a></p>` : ''}
 <div class="panel"><h2>${L.specs}</h2><dl class="spec-table">${specs.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>
 <div class="panel"><h2>${L.terms_h}</h2><div class="prices big"><div class="main"><b>${price(lang, c.price_day, cur)}</b><small>${L.per_day}</small></div><div><b>${price(lang, c.price_week, cur)}</b><small>${L.per_week}</small></div><div><b>${price(lang, c.price_month, cur)}</b><small>${L.per_month}</small></div></div>
 <ul class="list-check"><li>${t(lang, 'tc_km', { d: c.km_day, m: num(lang, c.km_month) })}</li><li>${t(lang, 'tc_extra', { p: price(lang, c.extra_km, cur) })}</li><li>${+c.deposit ? t(lang, 'tc_dep', { p: price(lang, c.deposit, cur) }) : L.tc_nodep}</li><li>${t(lang, 'tc_min', { n: c.min_days })}</li><li>${t(lang, 'tc_age', { n: age })}</li><li>${L.tc_ins}</li><li>${L.tc_pay}</li></ul></div>
@@ -201,6 +204,7 @@ ${similar.length ? `<section class="wrap sec pt0"><div class="sec-head"><h2>${t(
       if (page === 'faq') return pageWrap(lang, L.p_faq, `${faqHTML(L.faq)}<p><a class="btn btn-wa" ${waAttrs(code, L.wa_question, { source: 'faq' })}>${L.ask}</a></p>`);
       if (page === 'contact') return pageWrap(lang, L.p_contact, `<div class="two"><div class="panel"><h2>${L.c_wa_h}</h2><p class="muted">${L.c_wa_p}</p><div class="wa-list">${countries.map((c) => `<a class="btn btn-wa sm" ${waAttrs(c.code, t(lang, 'wa_general', { country: nm(c, lang) }), { source: 'contact' })}>${esc(nm(c, lang))}</a>`).join('')}</div></div><div class="panel"><h2>${L.c_company}</h2><p><b>${esc(company.name)}</b><br>${esc(company.address)}<br>${esc(company.registration)}</p><p>${L.c_email} : ${esc(company.email)}<br>${L.c_phone} : <span dir="ltr">${esc(company.phone)}</span></p></div></div><div class="panel"><h2>${L.c_form}</h2><form id="contactForm"><div class="two"><div class="field"><label for="c-name">${L.b_name}</label><input id="c-name" name="name"></div><div class="field"><label for="c-city">${L.s_city}</label><select id="c-city" name="city">${cityOpts}</select></div></div><div class="field"><label for="c-msg">${L.c_msg}</label><textarea id="c-msg" name="msg" rows="4"></textarea></div><a class="btn btn-wa" id="contactWa" ${waAttrs(code, L.wa_question, { source: 'contact' })}>${L.c_send}</a></form></div>`);
       if (page === 'about') return pageWrap(lang, L.p_about, `<p class="big-p">${L.about_1}</p><p>${t(lang, 'about_2', { c: countries.length, n: cityList.length })}</p><div class="cities c2">${countries.map((c) => `<a class="city" href="${url(lang, { type: 'country', country: c.code })}"><div><b>${esc(nm(c, lang))}</b><small>${c.cities.map((x) => esc(nm(x, lang))).join(' · ')}</small></div><span class="fl">${c.flag || ''}</span></a>`).join('')}</div>`);
+      if (page === 'credits') return pageWrap(lang, L.p_credits, `<p>${L.credits_p}</p><div class="scroll"><table class="credits"><tbody>${Object.values(photos).sort((a, b) => a.title.localeCompare(b.title)).map((ph) => `<tr><td>${esc(ph.title)}</td><td>${esc(ph.author)}</td><td>${ph.licenseUrl ? `<a href="${esc(ph.licenseUrl)}" rel="nofollow noopener" target="_blank">${esc(ph.license)}</a>` : esc(ph.license)}</td><td><a href="${esc(ph.source)}" rel="nofollow noopener" target="_blank">Wikimedia Commons</a></td></tr>`).join('')}</tbody></table></div>`, L.legal_eyebrow);
       const key = { legal: 'p_legal', terms: 'p_terms', privacy: 'p_privacy', cookies: 'p_cookies' }[page];
       const body = LEGAL[lang][page].map(([h, p]) => `<h2>${esc(h)}</h2><p>${esc(fill(p, company))}</p>`).join('') + (page === 'cookies' ? `<p><button class="btn ghost" type="button" id="resetCookies">${L.ck_reset}</button></p>` : '');
       return pageWrap(lang, L[key], body, L.legal_eyebrow);
@@ -215,7 +219,7 @@ ${similar.length ? `<section class="wrap sec pt0"><div class="sec-head"><h2>${t(
 
     function render(lang, r) {
       const L = T[lang];
-      let main, title, desc, ld = [], geo = null, code = r.country || defCountry, noindex = false;
+      let main, title, desc, ld = [], geo = null, code = r.country || defCountry, noindex = false, ogImg = null;
       const co = countryBy[code];
       const H = [L.home, url(lang, { type: 'home' })];
       if (r.type === 'home' || r.type === 'country') {
@@ -255,15 +259,16 @@ ${similar.length ? `<section class="wrap sec pt0"><div class="sec-head"><h2>${t(
         const v = { name: carName(c), city: nm(ci, lang), price: money(lang, c.price_day, c.currency), week: money(lang, c.price_week, c.currency), month: money(lang, c.price_month, c.currency), cat: L.cat[c.category], seats: c.seats, gear: L.gear[c.transmission], fuel: L.fuel[c.fuel], dep: +c.deposit ? t(lang, 'tc_dep', { p: money(lang, c.deposit, c.currency) }) + '.' : L.tc_nodep + '.' };
         main = viewCar(lang, c); title = t(lang, 'm_car_t', v); desc = t(lang, 'car_desc', v);
         ld = [bcLD([H, [nm(countryBy[code], lang), url(lang, { type: 'country', country: code })], [nm(ci, lang), url(lang, { type: 'city', country: code, city: ci.slug })], [carName(c)]]),
-          { '@type': 'Product', name: carName(c), description: desc, sku: c.ref, category: L.cat[c.category], color: L.color[c.color], brand: { '@type': 'Brand', name: c.make }, image: BASE + '/assets/og.png', offers: offerLD(lang, c) }];
+          { '@type': 'Product', name: carName(c), description: desc, sku: c.ref, category: L.cat[c.category], color: L.color[c.color], brand: { '@type': 'Brand', name: c.make }, image: photoOf(c) ? (/^https?:/.test(photoOf(c).file) ? photoOf(c).file : BASE + photoOf(c).file) : BASE + '/assets/og.png', offers: offerLD(lang, c) }];
+        ogImg = photoOf(c) ? (/^https?:/.test(photoOf(c).file) ? photoOf(c).file : BASE + photoOf(c).file) : null;
         geo = { region: REGION[code], place: nm(ci, lang), lat: ci.lat, lng: ci.lng };
       } else if (r.type === 'page') {
-        const key = { 'how-it-works': 'p_how', partners: 'p_partner', faq: 'p_faq', contact: 'p_contact', about: 'p_about', legal: 'p_legal', terms: 'p_terms', privacy: 'p_privacy', cookies: 'p_cookies' }[r.page];
+        const key = { 'how-it-works': 'p_how', partners: 'p_partner', faq: 'p_faq', contact: 'p_contact', about: 'p_about', legal: 'p_legal', terms: 'p_terms', privacy: 'p_privacy', cookies: 'p_cookies', credits: 'p_credits' }[r.page];
         main = viewPage(lang, r.page); title = `${L[key]} | Drivora`;
         desc = { 'how-it-works': L.p_how_lead, partners: L.p_partner_lead, about: L.about_1 }[r.page] || L.m_home_d;
         if (r.page === 'faq') ld = [faqLD(L.faq)];
       } else { main = pageWrap(lang, L.nf_h, `<p>${L.nf_p}</p><a class="btn" href="${url(lang, { type: 'home' })}">${L.home}</a>`); title = L.nf_h; desc = ''; noindex = true; }
-      return { main, title, desc: String(desc).slice(0, 300), ld, geo, code, noindex };
+      return { main, title, desc: String(desc).slice(0, 300), ld, geo, code, noindex, ogImg };
     }
 
     function head(lang, r, m) {
@@ -271,7 +276,7 @@ ${similar.length ? `<section class="wrap sec pt0"><div class="sec-head"><h2>${t(
       const g = m.geo ? `<meta name="geo.region" content="${m.geo.region}"><meta name="geo.placename" content="${esc(m.geo.place)}">${m.geo.lat ? `<meta name="geo.position" content="${m.geo.lat};${m.geo.lng}"><meta name="ICBM" content="${m.geo.lat}, ${m.geo.lng}">` : ''}` : '';
       const ld = m.ld.length ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': m.ld }).replace(/</g, '\\u003c')}</script>` : '';
       return `<title>${esc(m.title)}</title><meta name="description" content="${esc(m.desc)}">${m.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${canon}">${alt}`}
-<meta property="og:type" content="website"><meta property="og:site_name" content="Drivora"><meta property="og:title" content="${esc(m.title)}"><meta property="og:description" content="${esc(m.desc)}"><meta property="og:url" content="${canon}"><meta property="og:locale" content="${T[lang].og}"><meta property="og:image" content="${BASE}/assets/og.png"><meta name="twitter:card" content="summary_large_image">${g}${ld}`;
+<meta property="og:type" content="website"><meta property="og:site_name" content="Drivora"><meta property="og:title" content="${esc(m.title)}"><meta property="og:description" content="${esc(m.desc)}"><meta property="og:url" content="${canon}"><meta property="og:locale" content="${T[lang].og}"><meta property="og:image" content="${m.ogImg || BASE + '/assets/og.png'}"><meta name="twitter:card" content="summary_large_image">${g}${ld}`;
     }
 
     const LOGO = '<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B1320"/><path d="M11 28V12h8c6 0 10 3.4 10 8s-4 8-10 8z" fill="none" stroke="#FF5A36" stroke-width="4"/><circle cx="19" cy="20" r="2.6" fill="#F5EFE6"/></svg>';
@@ -286,7 +291,7 @@ ${similar.length ? `<section class="wrap sec pt0"><div class="sec-head"><h2>${t(
       const footer = `<footer class="footer"><div class="wrap footer-grid"><div><a class="logo" href="${url(lang, { type: 'home' })}">${LOGO}<span>Drivora</span></a><p>${t(lang, 'ft_tag', { c: countries.length })}</p><a class="btn btn-wa sm" ${waAttrs(code, t(lang, 'wa_general', { country: nm(co, lang) }), { source: 'footer' })}><span dir="ltr">+${esc(waNum(code))}</span></a></div>
 ${countries.map((c) => `<div><h4>${c.flag || ''} ${esc(nm(c, lang))}</h4>${c.cities.map((ci) => `<a href="${url(lang, { type: 'city', country: c.code, city: ci.slug })}">${t(lang, 'ft_rent', { city: nm(ci, lang) })}</a>`).join('')}</div>`).join('')}
 <div><h4>${L.ft_company}</h4>${[['about', L.p_about], ['how-it-works', L.p_how], ['partners', L.nav_partner], ['faq', L.p_faq], ['contact', L.p_contact]].map(([p, l]) => `<a href="${url(lang, { type: 'page', page: p })}">${l}</a>`).join('')}</div>
-<div><h4>${L.ft_legal}</h4>${[['legal', L.p_legal], ['terms', L.p_terms], ['privacy', L.p_privacy], ['cookies', L.p_cookies]].map(([p, l]) => `<a href="${url(lang, { type: 'page', page: p })}">${l}</a>`).join('')}</div></div>
+<div><h4>${L.ft_legal}</h4>${[['legal', L.p_legal], ['terms', L.p_terms], ['privacy', L.p_privacy], ['cookies', L.p_cookies], ['credits', L.p_credits]].map(([p, l]) => `<a href="${url(lang, { type: 'page', page: p })}">${l}</a>`).join('')}</div></div>
 <div class="wrap footer-bottom"><p>© ${today.slice(0, 4)} Drivora — ${esc(company.name)}. ${L.rights}</p><p class="muted">${L.ft_note}</p><p class="muted" id="curNote" hidden>${t(lang, 'approx', { cur: co.currency })}</p></div></footer>
 <a class="wa-float" aria-label="WhatsApp" ${waAttrs(code, t(lang, 'wa_general', { country: nm(co, lang) }), { source: 'float' })}><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3c.2.2 2.3 3.6 5.6 5 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.3z"/></svg></a>
 <div class="cookie" id="cookie" hidden><p>${L.ck_text} <a href="${url(lang, { type: 'page', page: 'cookies' })}">${L.ck_more}</a></p><div><button class="btn ghost sm" type="button" data-cookie="no">${L.ck_no}</button><button class="btn sm" type="button" data-cookie="yes">${L.ck_yes}</button></div></div>`;

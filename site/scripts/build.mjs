@@ -37,6 +37,7 @@ async function loadData() {
 }
 
 const D = await loadData();
+D.photos = existsSync(join(ROOT, 'data/photos.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/photos.json'), 'utf8')) : {};
 const core = Core.create(D, { base: BASE, today });
 const { LANGS, T } = Core;
 const rates = D.settings.rates || {};
@@ -75,7 +76,8 @@ cpSync(join(ROOT, 'admin'), join(DIST, 'admin'), { recursive: true });
 writeFileSync(join(DIST, 'admin/config.js'), `window.ADMIN_CFG=${JSON.stringify({ url: CFG.supabaseUrl, key: CFG.supabaseKey, site: BASE })};`);
 
 // Données de repli pour le navigateur
-out('data/base.json', JSON.stringify({ countries: D.countries, cities: D.cities, settings: D.settings }));
+const slimPhotos = Object.fromEntries(Object.entries(D.photos).map(([k, p]) => [k, { file: p.file, w: p.w, h: p.h, author: p.author }]));
+out('data/base.json', JSON.stringify({ countries: D.countries, cities: D.cities, settings: D.settings, photos: slimPhotos }));
 for (const co of core.countries) out(`data/cars-${co.code}.json`, JSON.stringify(core.cars.filter((c) => c.country === co.code)));
 
 // Sitemap (avec alternates hreflang), robots, llms.txt

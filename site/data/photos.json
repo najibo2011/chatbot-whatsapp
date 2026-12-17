@@ -1,0 +1,1012 @@
+{
+ "audi-a6": {
+  "file": "/photos/audi-a6.jpg",
+  "w": 800,
+  "h": 370,
+  "author": "Alexander-93",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg",
+  "title": "Audi A6"
+ },
+ "audi-q8": {
+  "file": "/photos/audi-q8.jpg",
+  "w": 800,
+  "h": 421,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg",
+  "title": "Audi Q8"
+ },
+ "audi-r8-v10": {
+  "file": "/photos/audi-r8-v10.jpg",
+  "w": 800,
+  "h": 428,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2020_Audi_R8_V10_5.2_Front.jpg",
+  "title": "Audi R8 V10"
+ },
+ "bmw-520i": {
+  "file": "/photos/bmw-520i.jpg",
+  "w": 800,
+  "h": 372,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_BMW_520d_M_Sport_Automatic_2.0_(1).jpg",
+  "title": "BMW 520i"
+ },
+ "bmw-740li": {
+  "file": "/photos/bmw-740li.jpg",
+  "w": 800,
+  "h": 352,
+  "author": "Kevauto",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_BMW_750i_(G12)_front_3.23.18.jpg",
+  "title": "BMW 740Li"
+ },
+ "bmw-m4-competition": {
+  "file": "/photos/bmw-m4-competition.jpg",
+  "w": 800,
+  "h": 412,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg",
+  "title": "BMW M4 Competition"
+ },
+ "bmw-z4": {
+  "file": "/photos/bmw-z4.jpg",
+  "w": 800,
+  "h": 395,
+  "author": "Alexander-93",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:BMW_G29_Z4_M40i_(Facelift)_1X7A6946-with-less-seller-info.jpg",
+  "title": "BMW Z4"
+ },
+ "byd-atto-3": {
+  "file": "/photos/byd-atto-3.jpg",
+  "w": 800,
+  "h": 434,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:BYD_Atto_3_1X7A6491.jpg",
+  "title": "BYD Atto 3"
+ },
+ "bentley-bentayga": {
+  "file": "/photos/bentley-bentayga.jpg",
+  "w": 800,
+  "h": 398,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_V8_(FL)_IMG_0005.jpg",
+  "title": "Bentley Bentayga"
+ },
+ "cadillac-escalade": {
+  "file": "/photos/cadillac-escalade.jpg",
+  "w": 800,
+  "h": 471,
+  "author": "BuickCentury04",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2026_Cadillac_Escalade_ESV.jpg",
+  "title": "Cadillac Escalade"
+ },
+ "chevrolet-camaro": {
+  "file": "/photos/chevrolet-camaro.jpg",
+  "w": 800,
+  "h": 427,
+  "author": "Kevauto",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Camaro_2SS_6.2L_front_3.16.19.jpg",
+  "title": "Chevrolet Camaro"
+ },
+ "chevrolet-corvette-c8": {
+  "file": "/photos/chevrolet-corvette-c8.jpg",
+  "w": 800,
+  "h": 418,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C8_IAA_2021_1X7A0156.jpg",
+  "title": "Chevrolet Corvette C8"
+ },
+ "chevrolet-tahoe": {
+  "file": "/photos/chevrolet-tahoe.jpg",
+  "w": 800,
+  "h": 488,
+  "author": "Kevauto",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Tahoe_RST,_front_3.7.22.jpg",
+  "title": "Chevrolet Tahoe"
+ },
+ "citroen-c3": {
+  "file": "/photos/citroen-c3.jpg",
+  "w": 800,
+  "h": 474,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_C3_Hybrid_110_%C3%AB-DSC6_Max_(IV)_%E2%80%93_f_05042026.jpg",
+  "title": "Citroën C3"
+ },
+ "dacia-duster": {
+  "file": "/photos/dacia-duster.jpg",
+  "w": 800,
+  "h": 484,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_TCe_130_Extreme_(III)_%E2%80%93_f_13102024.jpg",
+  "title": "Dacia Duster"
+ },
+ "dacia-logan": {
+  "file": "/photos/dacia-logan.jpg",
+  "w": 800,
+  "h": 438,
+  "author": "Mihnea Lazăr",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_2023_Front_2_(cropped).jpg",
+  "title": "Dacia Logan"
+ },
+ "dacia-sandero": {
+  "file": "/photos/dacia-sandero.jpg",
+  "w": 800,
+  "h": 535,
+  "author": "Alexander-93",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2023_Dacia_Sandero_III_DSC_6012.jpg",
+  "title": "Dacia Sandero"
+ },
+ "dodge-challenger": {
+  "file": "/photos/dodge-challenger.jpg",
+  "w": 800,
+  "h": 572,
+  "author": "MercurySable99",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_Dodge_Challenger_R_T_Scat_Pack,_front_right,_07-21-2024.jpg",
+  "title": "Dodge Challenger"
+ },
+ "ferrari-296-gtb": {
+  "file": "/photos/ferrari-296-gtb.jpg",
+  "w": 800,
+  "h": 458,
+  "author": "Max Baillie",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2022_Ferrari_296_(cropped).jpg",
+  "title": "Ferrari 296 GTB"
+ },
+ "ferrari-purosangue": {
+  "file": "/photos/ferrari-purosangue.jpg",
+  "w": 800,
+  "h": 535,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Purosangue_DSC_7008.jpg",
+  "title": "Ferrari Purosangue"
+ },
+ "ferrari-roma": {
+  "file": "/photos/ferrari-roma.jpg",
+  "w": 800,
+  "h": 483,
+  "author": "Mr.choppers",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2021_Ferrari_Roma_in_Rosso_Fiorano,_front_right.jpg",
+  "title": "Ferrari Roma"
+ },
+ "ferrari-sf90-stradale": {
+  "file": "/photos/ferrari-sf90-stradale.jpg",
+  "w": 800,
+  "h": 412,
+  "author": "Alexandre Prevot from Nancy, France",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_2019_Ferrari_SF90_Stradale_(48264238897)_(cropped).jpg",
+  "title": "Ferrari SF90 Stradale"
+ },
+ "fiat-500": {
+  "file": "/photos/fiat-500.jpg",
+  "w": 800,
+  "h": 542,
+  "author": "Ad Meskens",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fiat_500_(2007)_02.JPG",
+  "title": "Fiat 500"
+ },
+ "ford-bronco": {
+  "file": "/photos/ford-bronco.jpg",
+  "w": 800,
+  "h": 534,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ford_Bronco_(6th_generation)_Outer_Banks_1X7A0384.jpg",
+  "title": "Ford Bronco"
+ },
+ "ford-mustang-gt": {
+  "file": "/photos/ford-mustang-gt.jpg",
+  "w": 800,
+  "h": 398,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_Ford_Mustang_GT_5.0_facelift.jpg",
+  "title": "Ford Mustang GT"
+ },
+ "hyundai-accent": {
+  "file": "/photos/hyundai-accent.jpg",
+  "w": 800,
+  "h": 399,
+  "author": "Kevauto",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Accent_1.6L,_front_10.8.19.jpg",
+  "title": "Hyundai Accent"
+ },
+ "hyundai-creta": {
+  "file": "/photos/hyundai-creta.jpg",
+  "w": 800,
+  "h": 480,
+  "author": "CARS WORLD Kannada",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Creta_1.5_MPi_SX(O)_(India)_front_view.png",
+  "title": "Hyundai Creta"
+ },
+ "hyundai-elantra": {
+  "file": "/photos/hyundai-elantra.jpg",
+  "w": 800,
+  "h": 456,
+  "author": "Cutlass",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg",
+  "title": "Hyundai Elantra"
+ },
+ "hyundai-grand-i10": {
+  "file": "/photos/hyundai-grand-i10.jpg",
+  "w": 800,
+  "h": 458,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Hyundai_i10_1.0_Intro_(III)_%E2%80%93_f_03012021.jpg",
+  "title": "Hyundai Grand i10"
+ },
+ "hyundai-kona": {
+  "file": "/photos/hyundai-kona.jpg",
+  "w": 800,
+  "h": 451,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Kona_N_Line_(SX2)_DSC_8250.jpg",
+  "title": "Hyundai Kona"
+ },
+ "hyundai-staria": {
+  "file": "/photos/hyundai-staria.jpg",
+  "w": 800,
+  "h": 462,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_1X7A0321.jpg",
+  "title": "Hyundai Staria"
+ },
+ "hyundai-tucson": {
+  "file": "/photos/hyundai-tucson.jpg",
+  "w": 800,
+  "h": 429,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_1.6_T-GDI_PHEV_Prime_(IV)_%E2%80%93_f_05072025.jpg",
+  "title": "Hyundai Tucson"
+ },
+ "hyundai-i10": {
+  "file": "/photos/hyundai-i10.jpg",
+  "w": 800,
+  "h": 458,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Hyundai_i10_1.0_Intro_(III)_%E2%80%93_f_03012021.jpg",
+  "title": "Hyundai i10"
+ },
+ "jeep-wrangler-unlimited": {
+  "file": "/photos/jeep-wrangler-unlimited.jpg",
+  "w": 800,
+  "h": 474,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_Unlimited_(JL)_PHEV_IMG_5808.jpg",
+  "title": "Jeep Wrangler Unlimited"
+ },
+ "kia-carnival": {
+  "file": "/photos/kia-carnival.jpg",
+  "w": 800,
+  "h": 568,
+  "author": "MercurySable99",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_Kia_Carnival_Hybrid_EX,_front_right,_10-12-2025.jpg",
+  "title": "Kia Carnival"
+ },
+ "kia-k5": {
+  "file": "/photos/kia-k5.jpg",
+  "w": 800,
+  "h": 402,
+  "author": "Elise240SX",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2022_Kia_K5_GT-Line_in_Pacific_Blue,_Front_Left,_09-05-2022.jpg",
+  "title": "Kia K5"
+ },
+ "kia-pegas": {
+  "file": "/photos/kia-pegas.jpg",
+  "w": 800,
+  "h": 500,
+  "author": "JamesYoung8167",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kia_Pegas_Shishi_01_2022-10-15.jpg",
+  "title": "Kia Pegas"
+ },
+ "kia-picanto": {
+  "file": "/photos/kia-picanto.jpg",
+  "w": 800,
+  "h": 474,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_Kia_Picanto_3_Automatic_1.2_Front.jpg",
+  "title": "Kia Picanto"
+ },
+ "kia-seltos": {
+  "file": "/photos/kia-seltos.jpg",
+  "w": 800,
+  "h": 446,
+  "author": "Damian B Oh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kia_Seltos_SP2_PE_Snow_White_Pearl_(17)_(cropped).jpg",
+  "title": "Kia Seltos"
+ },
+ "kia-sportage": {
+  "file": "/photos/kia-sportage.jpg",
+  "w": 800,
+  "h": 419,
+  "author": "LuvsMG481",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_Kia_Sportage_S_front_only.jpg",
+  "title": "Kia Sportage"
+ },
+ "lamborghini-huracan-evo": {
+  "file": "/photos/lamborghini-huracan-evo.jpg",
+  "w": 800,
+  "h": 431,
+  "author": "MrWalkr",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP610.jpg",
+  "title": "Lamborghini Huracán EVO"
+ },
+ "lamborghini-huracan-sto": {
+  "file": "/photos/lamborghini-huracan-sto.jpg",
+  "w": 800,
+  "h": 431,
+  "author": "MrWalkr",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP610.jpg",
+  "title": "Lamborghini Huracán STO"
+ },
+ "lamborghini-revuelto": {
+  "file": "/photos/lamborghini-revuelto.jpg",
+  "w": 800,
+  "h": 451,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_DSC_6985_(cropped).jpg",
+  "title": "Lamborghini Revuelto"
+ },
+ "lamborghini-urus": {
+  "file": "/photos/lamborghini-urus.jpg",
+  "w": 800,
+  "h": 452,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg",
+  "title": "Lamborghini Urus"
+ },
+ "lamborghini-urus-se": {
+  "file": "/photos/lamborghini-urus-se.jpg",
+  "w": 800,
+  "h": 452,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg",
+  "title": "Lamborghini Urus SE"
+ },
+ "land-rover-range-rover-evoque": {
+  "file": "/photos/land-rover-range-rover-evoque.jpg",
+  "w": 800,
+  "h": 433,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg",
+  "title": "Land Rover Range Rover Evoque"
+ },
+ "land-rover-range-rover-sport": {
+  "file": "/photos/land-rover-range-rover-sport.jpg",
+  "w": 800,
+  "h": 422,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Range_Rover_Sport_HSE_3.0_Front.jpg",
+  "title": "Land Rover Range Rover Sport"
+ },
+ "land-rover-range-rover-sport-svr": {
+  "file": "/photos/land-rover-range-rover-sport-svr.jpg",
+  "w": 800,
+  "h": 422,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Range_Rover_Sport_HSE_3.0_Front.jpg",
+  "title": "Land Rover Range Rover Sport SVR"
+ },
+ "land-rover-range-rover-vogue": {
+  "file": "/photos/land-rover-range-rover-vogue.jpg",
+  "w": 800,
+  "h": 451,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg",
+  "title": "Land Rover Range Rover Vogue"
+ },
+ "mg-5": {
+  "file": "/photos/mg-5.jpg",
+  "w": 800,
+  "h": 399,
+  "author": "User3204",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2020_SAIC_MG_5_(front).jpg",
+  "title": "MG 5"
+ },
+ "mazda-cx-3": {
+  "file": "/photos/mazda-cx-3.jpg",
+  "w": 800,
+  "h": 432,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_Mazda_CX-3_Sport_NAV_Automatic_2.0_Front.jpg",
+  "title": "Mazda CX-3"
+ },
+ "mazda-cx-5": {
+  "file": "/photos/mazda-cx-5.jpg",
+  "w": 800,
+  "h": 516,
+  "author": "Mr.choppers",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-5_2.5_S_Select_in_Platinum_Quartz_Metallic,_front_right.jpg",
+  "title": "Mazda CX-5"
+ },
+ "mclaren-720s": {
+  "file": "/photos/mclaren-720s.jpg",
+  "w": 800,
+  "h": 398,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_McLaren_720S_V8_S-A_4.0.jpg",
+  "title": "McLaren 720S"
+ },
+ "mclaren-artura": {
+  "file": "/photos/mclaren-artura.jpg",
+  "w": 800,
+  "h": 409,
+  "author": "Liam Walker",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2021_McLaren_Artura_(1).jpg",
+  "title": "McLaren Artura"
+ },
+ "mercedes-amg-gt": {
+  "file": "/photos/mercedes-amg-gt.jpg",
+  "w": 800,
+  "h": 369,
+  "author": "Thesupermat",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Mercedes_AMG_GT_-_003.jpg",
+  "title": "Mercedes-AMG GT"
+ },
+ "mercedes-benz-a-class": {
+  "file": "/photos/mercedes-benz-a-class.jpg",
+  "w": 800,
+  "h": 417,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_A_180_Progressive_(W_177)_%E2%80%93_f_16032019.jpg",
+  "title": "Mercedes-Benz A-Class"
+ },
+ "mercedes-benz-c-200": {
+  "file": "/photos/mercedes-benz-c-200.jpg",
+  "w": 800,
+  "h": 405,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_5796.jpg",
+  "title": "Mercedes-Benz C 200"
+ },
+ "mercedes-benz-c-class": {
+  "file": "/photos/mercedes-benz-c-class.jpg",
+  "w": 800,
+  "h": 405,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_5796.jpg",
+  "title": "Mercedes-Benz C-Class"
+ },
+ "mercedes-benz-e-300": {
+  "file": "/photos/mercedes-benz-e-300.jpg",
+  "w": 800,
+  "h": 375,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_E220d_SE_Automatic_2.0_Front.jpg",
+  "title": "Mercedes-Benz E 300"
+ },
+ "mercedes-benz-g-63-amg": {
+  "file": "/photos/mercedes-benz-g-63-amg.jpg",
+  "w": 800,
+  "h": 494,
+  "author": "Julian Herzog (Website)",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W463_G_350_BlueTEC_01_(cropped).jpg",
+  "title": "Mercedes-Benz G 63 AMG"
+ },
+ "mercedes-benz-gle-coupe": {
+  "file": "/photos/mercedes-benz-gle-coupe.jpg",
+  "w": 800,
+  "h": 438,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLE_350_d_4MATIC_AMG_Line_(V_167)_%E2%80%93_f_18042021.jpg",
+  "title": "Mercedes-Benz GLE Coupé"
+ },
+ "mercedes-benz-s-500": {
+  "file": "/photos/mercedes-benz-s-500.jpg",
+  "w": 800,
+  "h": 371,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W223_IMG_3951.jpg",
+  "title": "Mercedes-Benz S 500"
+ },
+ "mercedes-benz-v-class": {
+  "file": "/photos/mercedes-benz-v-class.jpg",
+  "w": 800,
+  "h": 418,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_V_250_d_Exclusive_AMG_Line_Lang_(V_447)_%E2%80%93_Frontansicht,_29._Juni_2016,_D%C3%BCsseldorf.jpg",
+  "title": "Mercedes-Benz V-Class"
+ },
+ "mercedes-benz-vito": {
+  "file": "/photos/mercedes-benz-vito.jpg",
+  "w": 800,
+  "h": 418,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_V_250_d_Exclusive_AMG_Line_Lang_(V_447)_%E2%80%93_Frontansicht,_29._Juni_2016,_D%C3%BCsseldorf.jpg",
+  "title": "Mercedes-Benz Vito"
+ },
+ "mitsubishi-attrage": {
+  "file": "/photos/mitsubishi-attrage.jpg",
+  "w": 800,
+  "h": 488,
+  "author": "Mr.choppers",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2021_Mitsubishi_Mirage_Carbonite_Edition_in_White_Diamond,_front_right.jpg",
+  "title": "Mitsubishi Attrage"
+ },
+ "mitsubishi-pajero": {
+  "file": "/photos/mitsubishi-pajero.jpg",
+  "w": 800,
+  "h": 441,
+  "author": "DY5W-sport",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_V98_Pajero_Long_Body_Super_Exceed_3200_DI-D.JPG",
+  "title": "Mitsubishi Pajero"
+ },
+ "nissan-altima": {
+  "file": "/photos/nissan-altima.jpg",
+  "w": 800,
+  "h": 526,
+  "author": "MercurySable99",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Nissan_Altima_SR,_front_left,_05-05-2025.jpg",
+  "title": "Nissan Altima"
+ },
+ "nissan-gt-r": {
+  "file": "/photos/nissan-gt-r.jpg",
+  "w": 800,
+  "h": 335,
+  "author": "OSX",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg",
+  "title": "Nissan GT-R"
+ },
+ "nissan-kicks": {
+  "file": "/photos/nissan-kicks.jpg",
+  "w": 800,
+  "h": 500,
+  "author": "Elise240SX",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Kicks_SV_AWD_in_Deep_Blue_Pearl,_front_right,_2024-10-06.jpg",
+  "title": "Nissan Kicks"
+ },
+ "nissan-patrol": {
+  "file": "/photos/nissan-patrol.jpg",
+  "w": 800,
+  "h": 494,
+  "author": "EurovisionNim",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2016_Nissan_Patrol_(Y62)_Ti-L_wagon_(2018-09-17)_01.jpg",
+  "title": "Nissan Patrol"
+ },
+ "nissan-x-trail": {
+  "file": "/photos/nissan-x-trail.jpg",
+  "w": 800,
+  "h": 441,
+  "author": "LuvsMG481",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2023_Nissan_X-Trail_Ti_front.jpg",
+  "title": "Nissan X-Trail"
+ },
+ "peugeot-2008": {
+  "file": "/photos/peugeot-2008.jpg",
+  "w": 800,
+  "h": 458,
+  "author": "Cutlass",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:2023_Peugeot_2008_in_Vertigo_Blue,_front_left,_06-08-2025.jpg",
+  "title": "Peugeot 2008"
+ },
+ "peugeot-208": {
+  "file": "/photos/peugeot-208.jpg",
+  "w": 800,
+  "h": 398,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Peugeot_208_PureTech_130_EAT8_Allure_GT-Line_(II)_%E2%80%93_f_17102021.jpg",
+  "title": "Peugeot 208"
+ },
+ "peugeot-3008": {
+  "file": "/photos/peugeot-3008.jpg",
+  "w": 800,
+  "h": 488,
+  "author": "Alexander-93",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1360.jpg",
+  "title": "Peugeot 3008"
+ },
+ "porsche-911-carrera-s": {
+  "file": "/photos/porsche-911-carrera-s.jpg",
+  "w": 800,
+  "h": 535,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_DSC_7026.jpg",
+  "title": "Porsche 911 Carrera S"
+ },
+ "porsche-911-gt3-rs": {
+  "file": "/photos/porsche-911-gt3-rs.jpg",
+  "w": 800,
+  "h": 350,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Porsche_992_GT3_1X7A0323.jpg",
+  "title": "Porsche 911 GT3 RS"
+ },
+ "porsche-cayenne-coupe": {
+  "file": "/photos/porsche-cayenne-coupe.jpg",
+  "w": 800,
+  "h": 417,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(III,_Facelift)_%E2%80%93_f_01012025.jpg",
+  "title": "Porsche Cayenne Coupé"
+ },
+ "porsche-macan": {
+  "file": "/photos/porsche-macan.jpg",
+  "w": 800,
+  "h": 532,
+  "author": "Alexander-93",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IMG_2153.jpg",
+  "title": "Porsche Macan"
+ },
+ "renault-clio": {
+  "file": "/photos/renault-clio.jpg",
+  "w": 800,
+  "h": 455,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Renault_Clio_(V,_Facelift)_%E2%80%93_f_02092025.jpg",
+  "title": "Renault Clio"
+ },
+ "renault-trafic": {
+  "file": "/photos/renault-trafic.jpg",
+  "w": 800,
+  "h": 420,
+  "author": "LuvsMG481",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Renault_Trafic_LWB_Premium_front.jpg",
+  "title": "Renault Trafic"
+ },
+ "rolls-royce-cullinan": {
+  "file": "/photos/rolls-royce-cullinan.jpg",
+  "w": 800,
+  "h": 499,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg",
+  "title": "Rolls-Royce Cullinan"
+ },
+ "rolls-royce-cullinan-black-badge": {
+  "file": "/photos/rolls-royce-cullinan-black-badge.jpg",
+  "w": 800,
+  "h": 499,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg",
+  "title": "Rolls-Royce Cullinan Black Badge"
+ },
+ "rolls-royce-dawn": {
+  "file": "/photos/rolls-royce-dawn.jpg",
+  "w": 800,
+  "h": 448,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Dawn_V12_Automatic_6.6.jpg",
+  "title": "Rolls-Royce Dawn"
+ },
+ "rolls-royce-ghost": {
+  "file": "/photos/rolls-royce-ghost.jpg",
+  "w": 800,
+  "h": 458,
+  "author": "Mr.choppers",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2022_Rolls-Royce_Ghost_Black_Badge_in_Arctic_White,_front_left.jpg",
+  "title": "Rolls-Royce Ghost"
+ },
+ "seat-ibiza": {
+  "file": "/photos/seat-ibiza.jpg",
+  "w": 800,
+  "h": 494,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2026_SEAT_Ibiza_FR_6F_Auto_Zuerich_2025_DSC_3262.jpg",
+  "title": "Seat Ibiza"
+ },
+ "skoda-octavia": {
+  "file": "/photos/skoda-octavia.jpg",
+  "w": 800,
+  "h": 423,
+  "author": "Mike-fiesta",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skoda_Octavia_IV_liftback_(cropped).jpg",
+  "title": "Skoda Octavia"
+ },
+ "suzuki-swift": {
+  "file": "/photos/suzuki-swift.jpg",
+  "w": 800,
+  "h": 518,
+  "author": "Alexander-93",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_(2024)_hybrid_DSC_6076.jpg",
+  "title": "Suzuki Swift"
+ },
+ "tesla-model-3": {
+  "file": "/photos/tesla-model-3.jpg",
+  "w": 800,
+  "h": 532,
+  "author": "Alexander-93",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
+  "title": "Tesla Model 3"
+ },
+ "tesla-model-y": {
+  "file": "/photos/tesla-model-y.jpg",
+  "w": 800,
+  "h": 428,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Premium_(Facelift)_%E2%80%93_f_05052026.jpg",
+  "title": "Tesla Model Y"
+ },
+ "toyota-camry": {
+  "file": "/photos/toyota-camry.jpg",
+  "w": 800,
+  "h": 348,
+  "author": "EurovisionNim",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_01.jpg",
+  "title": "Toyota Camry"
+ },
+ "toyota-corolla": {
+  "file": "/photos/toyota-corolla.jpg",
+  "w": 800,
+  "h": 404,
+  "author": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Hybrid_(E210)_IMG_4338.jpg",
+  "title": "Toyota Corolla"
+ },
+ "toyota-fortuner": {
+  "file": "/photos/toyota-fortuner.jpg",
+  "w": 800,
+  "h": 472,
+  "author": "NZ Car Freak",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2015_Toyota_Fortuner_(New_Zealand).jpg",
+  "title": "Toyota Fortuner"
+ },
+ "toyota-hiace": {
+  "file": "/photos/toyota-hiace.jpg",
+  "w": 800,
+  "h": 508,
+  "author": "User3204",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2020_Toyota_HiAce_(front).jpg",
+  "title": "Toyota Hiace"
+ },
+ "toyota-hilux": {
+  "file": "/photos/toyota-hilux.jpg",
+  "w": 800,
+  "h": 397,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2016_Toyota_HiLux_Invincible_D-4D_4WD_2.4_Front.jpg",
+  "title": "Toyota Hilux"
+ },
+ "toyota-innova": {
+  "file": "/photos/toyota-innova.jpg",
+  "w": 800,
+  "h": 412,
+  "author": "© M 93",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Toyota_Innova_Zenix_2.0_V_(III)_%E2%80%93_f_22032025.jpg",
+  "title": "Toyota Innova"
+ },
+ "toyota-land-cruiser-prado": {
+  "file": "/photos/toyota-land-cruiser-prado.jpg",
+  "w": 800,
+  "h": 499,
+  "author": "Mr.choppers",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Land_Cruiser_250_VX_in_Platinum_White_Pearl_Mica,_front_left.jpg",
+  "title": "Toyota Land Cruiser Prado"
+ },
+ "toyota-land-cruiser-vxr": {
+  "file": "/photos/toyota-land-cruiser-vxr.jpg",
+  "w": 800,
+  "h": 450,
+  "author": "Autosdeprimera",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Land_Cruiser_300_3.4_ZX_(Colombia)_front_view_04.png",
+  "title": "Toyota Land Cruiser VXR"
+ },
+ "toyota-rav4": {
+  "file": "/photos/toyota-rav4.jpg",
+  "w": 800,
+  "h": 479,
+  "author": "Mr.choppers",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof,_front_left.jpg",
+  "title": "Toyota RAV4"
+ },
+ "toyota-yaris": {
+  "file": "/photos/toyota-yaris.jpg",
+  "w": 800,
+  "h": 492,
+  "author": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Yaris_Design_HEV_CVT_1.5_Front.jpg",
+  "title": "Toyota Yaris"
+ },
+ "volkswagen-touareg": {
+  "file": "/photos/volkswagen-touareg.jpg",
+  "w": 800,
+  "h": 427,
+  "author": "Alexander-93",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Touareg_(2023)_IMG_2080.jpg",
+  "title": "Volkswagen Touareg"
+ },
+ "nissan-sunny": {
+  "file": "/photos/nissan-sunny.jpg",
+  "w": 800,
+  "h": 410,
+  "author": "Ethan Llamas",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nissan_Almera_N18_1.0_VL_Turbo_Gun_Metallic.jpg",
+  "title": "Nissan Sunny"
+ }
+}
