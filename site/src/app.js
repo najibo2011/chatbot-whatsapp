@@ -44,6 +44,7 @@
 
   // ---------- Menus, cookies ----------
   $('#burger')?.addEventListener('click', () => $('#nav').classList.toggle('open'));
+  if (matchMedia('(max-width:560px)').matches) document.querySelectorAll('.seo-d').forEach((d) => d.removeAttribute('open'));
   document.addEventListener('click', (e) => $$('details.dd[open]').forEach((d) => { if (!d.contains(e.target)) d.open = false; }));
   const ck = $('#cookie');
   if (ck && !store.get('dv_cookie')) ck.hidden = false;
