@@ -12,3 +12,7 @@ Site statique (HTML/CSS/JS, sans build) : on choisit une voiture, la réservatio
 
 ## Pages (exemples)
 `#/location/dubai`, `#/location/marrakech?cat=economy`, `#/pays/sa`, `#/categorie/luxury`, `#/marque/Toyota`, `#/mensuel`, `#/voiture/<id>`
+
+## Importer un inventaire réel
+Remplir un CSV avec les colonnes de `data/cars.csv`, puis :
+`node site/scripts/import-csv.mjs mon-inventaire.csv` (remplace `data/cars.json` et `assets/js/data.js`).
